@@ -1,0 +1,11 @@
+Iteration;Problem;QPU;Qubits;Searched;T_transp;T_exec;T_res;IBM_whole_time;IBM_usage_time;G_orig;G_transp;depth_orig;depth_transp;Mean_err;Job id;Algorithm
+1;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0257;0.6563;10.1738;3.683758;2;90;96;3;4;0.076497;d5u83spfodos73em2gi0;Grenoble parallel
+2;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0229;0.5676;19.1808;17.414485;2;90;96;3;4;0.079427;d5u83vkbmr9c739nuvjg;Grenoble parallel
+3;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0321;0.5965;6.0234;3.941311;2;90;96;3;4;0.082031;d5u844kcqoec73dkkorg;Grenoble parallel
+4;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.037;0.8095;5.9556;3.731552;2;90;96;3;4;0.089844;d5u846cbmr9c739nuvs0;Grenoble parallel
+5;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0269;0.5554;18.983;17.796196;2;90;96;3;4;0.076172;d5u8481fodos73em2gug;Grenoble parallel
+6;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0245;0.9241;5.7964;3.800731;2;90;96;3;4;0.08431;d5u84d1fodos73em2h50;Grenoble parallel
+7;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0506;0.5908;5.5888;3.974618;2;90;96;3;4;0.074219;d5u84escqoec73dkkp90;Grenoble parallel
+8;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0658;0.694;18.688;16.918509;2;90;96;3;4;0.072266;d5u84gccqoec73dkkpcg;Grenoble parallel
+9;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0457;0.7688;6.7475;3.854409;2;90;96;3;4;0.08138;d5u84lcbmr9c739nv0f0;Grenoble parallel
+10;SplitInOne_3num_10Q;ibm_marrakesh;30;3;0.0392;0.6122;7.7639;3.570869;2;90;96;3;4;0.079753;d5u84n9fodos73em2hh0;Grenoble parallel

@@ -1,0 +1,11 @@
+Iteration;Problem;QPU;Qubits;Searched;T_transp;T_exec;T_res;IBM_whole_time;IBM_usage_time;G_orig;G_transp;depth_orig;depth_transp;Mean_err;Job id;Algorithm
+1;Original_3num_5Q;ibm_marrakesh;5;3;0.091;0.7803;310.0701;108.179148;2;61;924;53;515;0.834961;d5sd32feglic739vam90;Grenoble
+2;Original_3num_5Q;ibm_marrakesh;5;3;0.1305;1.271;73.135;3.947436;2;61;924;53;515;0.833984;d5sd5gc9u8fs73bd8e9g;Grenoble
+3;Original_3num_5Q;ibm_marrakesh;5;3;0.0578;1.2444;136.2209;4.226734;2;61;924;53;515;0.832031;d5sd62veglic739vapi0;Grenoble
+4;Original_3num_5Q;ibm_marrakesh;5;3;0.0638;1.1661;16.5521;4.978166;2;61;924;53;515;0.811523;d5sd75k9u8fs73bd8fvg;Grenoble
+5;Original_3num_5Q;ibm_marrakesh;5;3;0.0672;0.6693;26.517;3.686632;2;61;924;53;515;0.725586;d5sd79oubqnc73c4iqug;Grenoble
+6;Original_3num_5Q;ibm_marrakesh;5;3;0.0606;0.8655;21.5174;4.550988;2;61;924;53;515;0.810547;d5sd7goubqnc73c4ir70;Grenoble
+7;Original_3num_5Q;ibm_marrakesh;5;3;0.0592;1.0177;21.7423;4.029875;2;61;924;53;515;0.819336;d5sd7mgubqnc73c4irdg;Grenoble
+8;Original_3num_5Q;ibm_marrakesh;5;3;0.0396;1.1682;21.2086;3.76512;2;61;924;53;515;0.724609;d5sd7sneglic739varg0;Grenoble
+9;Original_3num_5Q;ibm_marrakesh;5;3;0.0779;0.8337;21.917;4.815729;2;61;924;53;515;0.84082;d5sd823v0pgs7392jr90;Grenoble
+10;Original_3num_5Q;ibm_marrakesh;5;3;0.0744;1.0332;21.8411;4.342679;2;61;924;53;515;0.820312;d5sd880ubqnc73c4is2g;Grenoble
